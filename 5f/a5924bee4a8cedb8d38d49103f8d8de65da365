@@ -1,0 +1,21 @@
+README.md
+  s_3ff808383ab9fc::t_6158f2d23e9629 1-19
+index.html
+  s_3ff808383ab9fc::t_bbafa1e97d3b59 1-4499
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5fa5924bee4a8cedb8d38d49103f8d8de65da365",
+  "prompts": {},
+  "sessions": {
+    "s_3ff808383ab9fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bc20-1f7f-7b23-8e30-93c81aebeb47",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "MRLEILOVE <29917093+MRLEILOVE@users.noreply.github.com>"
+    }
+  }
+}
